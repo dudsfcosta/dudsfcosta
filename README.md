@@ -121,7 +121,7 @@ Sass        █░░░░░░░░░░░░░░░░░░░░░�
 
 Sou ilustradora digital freelancer sob o nome **Khaosphaneia** — desenho de personagem, emotes e peças para criadores de conteúdo. É onde a parte visual deste perfil vem: o olhar de quem desenha a interface e sabe por que cada elemento está ali.
 
-<a href="https://khaosphaneia.carrd.co"><img src="https://img.shields.io/badge/Commisions-Khaosphaneia-6D4C7D?style=flat-square" alt="Commissions" /></a>
+<a href="https://khaosphaneia.carrd.co"><img src="https://img.shields.io/badge/Commissions-Khaosphaneia-6D4C7D?style=flat-square" alt="Commissions" /></a>
 <a href="https://twitter.com/khaosphaneia"><img src="https://img.shields.io/badge/X-@khaosphaneia-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
 <a href="https://instagram.com/khaosphaneia"><img src="https://img.shields.io/badge/Instagram-@khaosphaneia-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
