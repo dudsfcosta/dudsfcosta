@@ -11,7 +11,7 @@ Campinas, SP · Brasil
 <a href="https://dudsfcosta.github.io/portfolio-eduarda-costa/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-6D4C7D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" /></a>
 <a href="https://www.linkedin.com/in/eduarda-ferreira-costa/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:eduarda_fcosta@hotmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
-<a href="https://khaosphaneia.carrd.co"><img src="https://img.shields.io/badge/Ilustra%C3%A7%C3%A3o-1F1B24?style=for-the-badge&logo=artstation&logoColor=white" alt="Ilustração" /></a>
+<!--<a href="https://khaosphaneia.carrd.co"><img src="https://img.shields.io/badge/Ilustra%C3%A7%C3%A3o-1F1B24?style=for-the-badge&logo=artstation&logoColor=white" alt="Ilustração" /></a>-->
 
 </div>
 
