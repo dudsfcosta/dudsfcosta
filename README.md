@@ -28,8 +28,8 @@ Trabalho como designer e freelancer de ilustração — o que significa que, al�
 | Frente | Estado |
 |---|---|
 | **Back-end com Python** (EBAC Full Stack) | em andamento |
-<!-- | **Ilustração digital** (Khaosphaneia) | commissions abertas | -->
 | **Front-end**: TypeScript, arquitetura de componentes | aprofundando |
+<!-- | **Ilustração digital** (Khaosphaneia) | commissions abertas | -->
 
 ---
 
