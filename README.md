@@ -114,7 +114,7 @@ Sass        █░░░░░░░░░░░░░░░░░░░░░�
 ```
 
 </details>
-
+<!--
 ---
 
 ## 🎨 E também
@@ -126,7 +126,7 @@ Sou ilustradora digital freelancer sob o nome **Khaosphaneia** — desenho de pe
 <a href="https://instagram.com/khaosphaneia"><img src="https://img.shields.io/badge/Instagram-@khaosphaneia-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
 ---
-
+-->
 <div align="center">
 
 <picture>
